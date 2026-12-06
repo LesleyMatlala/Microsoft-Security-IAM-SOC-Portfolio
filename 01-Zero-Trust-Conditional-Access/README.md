@@ -25,22 +25,17 @@ Default tenant configurations and legacy authentication protocols (POP3, IMAP, S
 ## 3. Implementation & Validation Screenshots
 
 ### Step 1: Licensed Lab Users (`Microsoft 365 E5`)
-![Active Users and Licenses]
+![Active Users and Licenses](../screenshots/01-active-users-licenses.png)
 
 ### Step 2: Active Conditional Access Policies Overview
-![Conditional Access Policies Overview]
+![Conditional Access Policies Overview](../screenshots/02-ca-policies-overview.png)
 
-### Step 3: Legacy Authentication Block Configuration (`CA01`)
-![CA01 Policy Details]
+### Steps 3–4: Policy Configurations (`CA01` & `CA02`)
+![CA01 Policy Details](../screenshots/03-ca01-block-legacy-auth.png)
+![CA02 Policy Configuration](../screenshots/04-ca02-require-mfa.png)
 
-### Step 4: Tenant-Wide MFA Policy Configuration (`CA02`)
-![CA02 Policy Configuration]
+### Steps 5–7: Audit & Sign-In Logs (`MFA Registration` & `CA02 Success`)
+![Audit Logs MFA Registration](../screenshots/05-audit-log-mfa-registration.png)
+![Sign-In Authentication Details](../screenshots/06-signin-log-auth-details.png)
+![Sign-In Conditional Access Result](../screenshots/07-signin-log-ca-success.png)
 
-### Step 5: End-User MFA Registration (Entra ID Audit Logs)
-![Audit Logs MFA Registration]
-
-### Step 6: Authentication Details Verification (`MFA Satisfied`)
-![Sign-In Authentication Details]
-
-### Step 7: Conditional Access Evaluation Proof (`CA02: Success`)
-![Sign-In Conditional Access Result]
