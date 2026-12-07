@@ -32,7 +32,7 @@ Without periodic access recertification and automated provisioning, users accumu
 ![My Access Review Decisions](../02-p2-myaccess-decisions.png)
 
 ### Step 3: Automated Joiner Workflow Configuration (`WF01`)
-![Lifecycle Workflow Overview](../02-p2-wf01-overview.png)
+![Lifecycle Workflow Overview](../04-lifecycle-workflow-tasks.png)
 
 ### Step 4: Troubleshooting Missing Directory Manager Attribute
 ![Workflow Troubleshooting Error](../04-lifecycle-workflow-tasks.png)
