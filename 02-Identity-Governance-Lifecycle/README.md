@@ -35,7 +35,7 @@ Without periodic access recertification and automated provisioning, users accumu
 ![Lifecycle Workflow Overview](../04-lifecycle-workflow-tasks.png)
 
 ### Step 4: Troubleshooting Missing Directory Manager Attribute
-![Workflow Troubleshooting Error](../04-lifecycle-workflow-tasks.png)
+![Workflow Troubleshooting Error](../02-p2-wf01-history-error.png)
 
 ### Step 5: On-Demand Execution & All Tasks Completed (`Workflow History`)
 ![Lifecycle Workflow Execution History](../05-lifecycle-workflow-history.png)
