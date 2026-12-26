@@ -33,7 +33,7 @@ Without centralized log ingestion and automated correlation rules, credential-st
 ![Triggered Alert](./screenshots/06-p6-05-sentinel-alert-triggered.png)
 
 ### Step 6: Alert Query Evidence & Entity Mapping
-![Alert Query Results](./screenshots/06-p6-06-alert-entities-investigation.png.png)
+![Alert Query Results](./screenshots/06-p6-06-alert-entities-investigation.png)
 
 ### Step 7: SOC Analyst Triage, Classification & Resolution
 ![Alert Resolved Triage](./screenshots/06-p6-07-soc-alert-resolved-triage.png)
